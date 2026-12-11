@@ -1,0 +1,9 @@
+Search Engines Overview 073
+
+An inverted index maps each term to the documents that contain it. This structure avoids scanning every document for every query and makes retrieval faster.
+
+TF-IDF combines term frequency and inverse document frequency. A term receives more weight when it occurs often in one document but appears in relatively few documents across the collection.
+
+A search engine retrieves documents that are relevant to a user's query. It commonly preprocesses text, builds an index, finds candidate documents, and ranks the results.
+
+Key concepts include search engine, inverted index, keyword matching, tf idf.

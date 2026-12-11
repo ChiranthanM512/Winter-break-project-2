@@ -1,0 +1,9 @@
+Networking Overview 060
+
+Cloud computing provides computing resources over a network. Distributed systems coordinate multiple computers to deliver services with scalability and resilience.
+
+Computer networks connect devices so that they can exchange data and share resources. Protocols define the rules used for communication.
+
+The TCP IP model describes how data moves across interconnected networks. Routers forward packets, while bandwidth describes the capacity of a communication link.
+
+Students can compare definitions, examples, advantages, limitations, and real-world use cases when studying networking.

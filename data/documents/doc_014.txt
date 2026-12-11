@@ -1,0 +1,9 @@
+Cybersecurity Overview 014
+
+Firewalls monitor network traffic according to security rules. Malware can damage systems or steal information, and phishing attempts to trick people into revealing private details.
+
+Good security combines technical controls, software updates, backups, user awareness, and careful handling of personal information.
+
+Cybersecurity protects computers, networks, and data from unauthorized access. Authentication checks identity, while encryption protects information by converting it into unreadable form.
+
+This document discusses practical applications, important terminology, and current challenges related to cybersecurity.

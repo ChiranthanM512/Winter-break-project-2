@@ -1,0 +1,9 @@
+Artificial Intelligence Overview 051
+
+Researchers evaluate an AI model using accuracy, precision, recall, and test data. Reliable systems must reduce bias, protect privacy, and explain important decisions.
+
+Artificial intelligence enables computer systems to perform tasks that normally require human intelligence. Machine learning models learn patterns from training data and use those patterns to make predictions.
+
+Deep learning uses neural networks with multiple layers. These networks can recognize images, understand language, and support automation in areas such as healthcare, transport, and education.
+
+Students can compare definitions, examples, advantages, limitations, and real-world use cases when studying artificial intelligence.

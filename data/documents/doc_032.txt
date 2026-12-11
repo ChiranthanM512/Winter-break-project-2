@@ -1,0 +1,9 @@
+Data Structures Overview 032
+
+Data structures organize information so that algorithms can access and update it efficiently. Arrays store elements in indexed positions, while linked lists connect nodes using references.
+
+Stacks follow the last in first out rule and queues follow the first in first out rule. Trees represent hierarchical data, while graphs model relationships between connected objects.
+
+Hash tables use a hash function to map keys to positions in an array. Their average lookup time is often constant, although collisions must be handled carefully.
+
+This document discusses practical applications, important terminology, and current challenges related to data structures.
